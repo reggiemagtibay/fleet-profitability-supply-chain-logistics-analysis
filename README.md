@@ -5,7 +5,7 @@
 ---
 
 ## 📌 Overview
-This project analyzes large-scale logistics and transportation operations to uncover the key drivers of profitability across revenue generation, route optimization, fleet maintenance, driver productivity, and customer strategy.
+This project analyzes simulated data for a fictional trucking company to uncover the key drivers of profitability across revenue generation, route optimization, fleet maintenance, driver productivity, and customer strategy.
 
 By consolidating fragmented logistics datasets into a unified business intelligence framework, this analysis helps leadership identify where margins are strongest, where operational inefficiencies reduce profitability, and how predictive planning can support sustainable growth.
 
@@ -116,10 +116,8 @@ Integrate forecasting into budgeting, route planning, customer strategy, and fle
 
 ### SQL:
 - Multi-table Joins  
-- CTEs  
 - CASE Statements  
 - Aggregate Functions  
-- Window Functions  
 - Feature Engineering  
 - KPI Development  
 
@@ -145,11 +143,11 @@ Integrate forecasting into budgeting, route planning, customer strategy, and fle
 ---
 
 ## 📊 Data Source
-This project uses publicly available data from Kaggle for analytical and educational purposes.
+This project uses a publicly available simulated dataset from Kaggle. The company, its customers and its drivers are fictional.
 
 - Source: [here](https://www.kaggle.com/datasets/yogape/logistics-operations-database)
 
-The dataset was cleaned, transformed, and modeled to support cross-country and stage-based analysis.
+The dataset was cleaned, transformed, and modeled to support route, driver, truck, fuel, customer and monthly revenue analysis.
 
 ---
 
