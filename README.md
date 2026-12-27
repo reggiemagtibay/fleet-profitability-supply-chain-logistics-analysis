@@ -1,5 +1,7 @@
 # 🚛 Fleet Profitability & Supply Chain Performance Intelligence Analysis
 
+**Data context:** Simulated logistics and financial data for a fictional trucking company. This is a BI demonstration, not a client engagement.
+
 > A strategic end-to-end SQL & Power BI analysis of logistics revenue, fleet efficiency, route profitability, customer segmentation, and predictive operational performance.
 
 ---
